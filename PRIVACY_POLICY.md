@@ -119,5 +119,5 @@ Esta política puede actualizarse. La versión más reciente debe publicarse con
 Para preguntas sobre privacidad, soporte o solicitudes relacionadas con tus datos, puedes contactar al desarrollador responsable:
 
 - **Desarrollador:** Juan David Martin Salgado
-- **Correo electrónico:** msjuandavid@gmail.com
+- **Correo electrónico:** jdmartins1111@gmail.com
 - **Aplicación:** LectorFlash (`com.lectorflash.app`)
