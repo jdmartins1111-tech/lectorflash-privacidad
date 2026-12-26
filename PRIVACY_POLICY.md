@@ -26,22 +26,25 @@ La app guarda datos locales como:
 Estos datos se almacenan en el almacenamiento local del dispositivo o en mecanismos proporcionados por el sistema operativo, y pueden eliminarse al desinstalar la app o limpiar los datos de la app.
 
 ### 2.3 Claves o credenciales ingresadas por el usuario
-Si el usuario habilita funciones opcionales basadas en IA y proporciona una clave de API de Gemini, esa clave se mantiene únicamente en almacenamiento temporal de sesión (`sessionStorage`) y se envía mediante cabecera segura (`x-goog-api-key`) solo cuando el usuario solicita generar un resumen. No se guarda de forma permanente en disco ni en servidores de LectorFlash.
+Si el usuario habilita funciones opcionales basadas en IA y proporciona una clave de API de Gemini, esa clave se mantiene únicamente en almacenamiento temporal de sesión (`sessionStorage`) y se envía mediante cabecera segura (`x-goog-api-key`) solo cuando el usuario solicita generar un resumen. Para crear el resumen se envía a Google Gemini el texto necesario del documento. No se guarda de forma permanente en disco ni en servidores de LectorFlash. No envíes información confidencial o sensible en los textos que proceses con IA.
 
 ### 2.4 YouTube
 Cuando el usuario solicita leer la transcripción de un video de YouTube, la app puede enviar la URL o ID del video a un servicio que obtiene la transcripción y metadatos del video. Los metadatos pueden incluir título, autor y miniatura. La app no recopila datos personales del usuario a través de YouTube; el usuario debe revisar las políticas de YouTube y Google.
 
-### 2.5 Compras y suscripciones
+### 2.5 Traducción
+Si el usuario solicita traducir texto dentro de la app, los fragmentos de texto y el par de idiomas seleccionados se envían a servicios externos de traducción, que pueden incluir Google Translate y MyMemory. MyMemory puede almacenar a largo plazo los segmentos de texto enviados, según sus propios términos. No envíes información confidencial, sensible o personal para traducir.
+
+### 2.6 Compras y suscripciones
 Las suscripciones Premium se procesan a través de Google Play Billing. LectorFlash no recibe ni almacena datos de pago completos como tarjetas de crédito. Google Play puede procesar y almacenar información de facturación según sus propias políticas.
 
 En la versión actual para Android, la verificación de suscripción (`lectorflash_premium`) se realiza directamente en el dispositivo mediante Google Play Billing sin enviar el token de compra a un servidor externo.
 
-### 2.6 Anuncios
+### 2.7 Anuncios
 La versión gratuita puede mostrar anuncios mediante Google AdMob. AdMob puede recopilar y procesar datos, incluyendo identificadores de dispositivo, datos de uso, información técnica y métricas publicitarias, según las políticas de Google.
 
 LectorFlash muestra opciones de consentimiento cuando corresponda, especialmente en EEA, Reino Unido y Suiza, mediante Google User Messaging Platform (UMP). Cuando aplica, el usuario puede reabrir y modificar sus preferencias en cualquier momento desde **Configuración > Preferencias de privacidad de anuncios**.
 
-### 2.7 Sincronización opcional con Google
+### 2.8 Sincronización opcional con Google
 Si se habilita y el usuario inicia sesión con Google, LectorFlash puede sincronizar datos de lectura, progreso, memoria de lectura y temas personales con servicios de almacenamiento asociados a la cuenta del usuario, únicamente para usuarios Premium.
 
 La sincronización es opcional y requiere acción explícita del usuario. Google puede procesar datos conforme a sus propias políticas.
@@ -80,6 +83,7 @@ LectorFlash utiliza o puede utilizar servicios de Google:
 - YouTube services (transcripciones)
 - Google Cloud / Gemini (resúmenes, si se usa por el usuario)
 - Google Sign-In y almacenamiento en nube (sincronización opcional, aún puede estar en preparación)
+- MyMemory (traducciones solicitadas por el usuario)
 
 Cada servicio de terceros maneja datos conforme a sus propias políticas.
 
