@@ -2,7 +2,7 @@
 
 **Última actualización:** 25 de diciembre de 2026
 
-Esta página explica cómo solicitar la eliminación de datos de la app **LectorFlash** (`com.lectorflash.app`), desarrollada por Juan David Martin Salgado.
+Esta página explica cómo solicitar la eliminación de datos de la app **LectorFlash** (`com.lectorflash.app`), desarrollada por LectorFlash.
 
 LectorFlash no requiere crear una cuenta y no almacena tus documentos, progreso de lectura ni preferencias en servidores propios. La mayoría de los datos se guardan únicamente en tu dispositivo.
 
@@ -45,6 +45,6 @@ Para la eliminación de datos en poder de esos terceros, puedes dirigirte tambi�
 
 ## 4. Contacto
 
-- **Desarrollador:** Juan David Martin Salgado
+- **Desarrollador:** LectorFlash
 - **Correo electrónico:** jdmartins1111@gmail.com
 - **Aplicación:** LectorFlash (`com.lectorflash.app`)
