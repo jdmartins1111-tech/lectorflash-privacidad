@@ -108,7 +108,7 @@ LectorFlash no está dirigida a menores de 13 años. Si un usuario cree que un m
 
 ## 9. Derechos del usuario
 
-Según la jurisdicción, el usuario puede tener derechos para acceder, corregir o eliminar datos. La mayoría de los datos de la app están en el dispositivo y pueden eliminarse localmente. Para solicitudes relacionadas con servicios externos, el usuario debe contactar a los prestadores respectivos o al desarrollador.
+El desarrollador no recopila ni almacena datos personales de los usuarios en servidores propios y no ofrece cuentas de usuario, por lo que no es necesario enviar solicitudes de eliminación de datos al desarrollador. Los datos locales (documentos importados, progreso y preferencias) están únicamente en el dispositivo y el usuario puede eliminarlos en cualquier momento desde la propia app, borrando los datos de la app en los ajustes de Android o desinstalándola. Los datos procesados por terceros (por ejemplo, Google AdMob, Google Play, MyMemory o Google Gemini cuando el usuario utiliza esas funciones) se gestionan directamente con cada proveedor conforme a sus políticas y mecanismos de control. Para preguntas generales sobre esta política, puedes escribir al correo de contacto de la sección 11.
 
 ## 10. Cambios a esta política
 

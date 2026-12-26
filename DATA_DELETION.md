@@ -16,19 +16,13 @@ Puedes eliminar los datos locales en cualquier momento:
 
 Al hacerlo, esta información se elimina de inmediato del dispositivo.
 
-## 2. Solicitar la eliminación de otros datos
+## 2. Datos en poder de terceros
 
-Si quieres solicitar la eliminación de datos procesados por servicios de terceros que usaste desde la app (por ejemplo, Google AdMob, Google Play, MyMemory o Google Gemini), o tienes preguntas sobre tus datos, escribe a:
+El desarrollador no recopila ni almacena datos de usuarios en servidores propios y no ofrece cuentas, por lo que **no es necesario enviar solicitudes de eliminación de datos al desarrollador**: no conservamos datos que buscar y eliminar en tus solicitudes.
 
-**Correo electrónico:** jdmartins1111@gmail.com
+Los datos procesados por servicios de terceros que usaste desde la app (por ejemplo, Google AdMob, Google Play, MyMemory o Google Gemini) se gestionan directamente con cada proveedor, conforme a sus políticas y mecanismos de control (por ejemplo, los ajustes de publicidad de tu cuenta de Google). El desarrollador no puede eliminar datos que están en poder de esos proveedores.
 
-Indica en tu mensaje:
-
-- Nombre de la app: **LectorFlash**
-- Qué datos quieres eliminar (por ejemplo: datos publicitarios, mensajes enviados a un servicio de traducción o a Gemini)
-- Una forma de contactarte para responder a tu solicitud
-
-Responderemos las solicitudes sobre datos bajo nuestro control en un plazo máximo de 30 días.
+Si tienes preguntas generales sobre esta página o sobre la app, puedes escribir a **jdmartins1111@gmail.com** indicando que se trata de LectorFlash.
 
 ## 3. Datos que se eliminan y datos que se conservan
 
